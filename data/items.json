@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop",
+    "descripcion": "Laptop Lenovo i7 16GB RAM"
+  },
+  {
+    "id": 2,
+    "nombre": "Celular",
+    "descripcion": "Samsung Galaxy S21"
+  },
+  {
+  "id": 3,
+  "nombre": "Audífonos",
+  "descripcion": "Audífonos inalámbricos Bluetooth"
+  },
+  {
+  "id": 4,
+  "nombre": "Teclado",
+  "descripcion": "Teclado mecánico RGB"
+  },
+  {
+  "id": 5,
+  "nombre": "Mouse",
+  "descripcion": "Mouse gamer 16000 DPI"
+  }
+]

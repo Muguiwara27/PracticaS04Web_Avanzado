@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API Frontend</title>
+</head>
+<body>
+    <h1>Lista de Productos</h1>
+    <button onclick="loadItems()">Cargar Items</button>
+    <ul id="list"></ul>
+
+    <script>
+        async function loadItems() {
+            const res = await fetch('http://localhost:3000/items');
+            const data = await res.json();
+
+            const list = document.getElementById('list');
+            list.innerHTML = '';
+
+            data.forEach(item => {
+                const li = document.createElement('li');
+                li.textContent = item.nombre + ' - ' + item.descripcion;
+                list.appendChild(li);
+            });
+        }
+    </script>
+</body>
+</html>
